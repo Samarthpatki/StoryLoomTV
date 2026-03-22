@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Main app theme — Compose handles everything -->
+    <style name="Theme.StoryLoomTv" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/deep_black</item>
+    </style>
+
+    <!-- Splash theme -->
+    <style name="Theme.StoryLoomTv.Splash" parent="android:Theme.Material.Light.NoActionBar">
+<!--        <item name="android:windowBackground">@drawable/splash_background</item>-->
+        <item name="android:statusBarColor">#080A0F</item>
+        <item name="android:navigationBarColor">#080A0F</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+</resources>
