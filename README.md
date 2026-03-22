@@ -138,7 +138,7 @@ Android Studio
 
 ## Download
 
-**[⬇️ Download Latest APK](https://github.com/yourusername/storyloomtv/releases/latest)**
+**[⬇️ Download Latest APK](https://github.com/Samarthpatki/StoryLoomTV/releases/tag/NewV1)**
 
 Requires Android 8.0+ — Android TV only
 
