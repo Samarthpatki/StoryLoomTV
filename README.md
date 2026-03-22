@@ -15,39 +15,71 @@
 
 ## What Is This?
 
-An AI-powered voice-driven interactive story experience
-built for Android TV. Pick Horror or Mystery, name your
-hero, then literally speak to the characters — Gemini AI
-reads your response and shapes the next chapter around
-what you actually said.
+StoryLoomTV is an AI-powered voice-driven interactive
+narrative experience built exclusively for Android TV.
 
-Not a game. Not a show. Something in between.
+Most story apps give you buttons to press.
+StoryLoomTV gives you a voice.
+
+Pick Horror or Mystery. Name your hero. Then speak
+directly to the AI characters — they remember what
+you said, react to your fear, reward your bravery
+and punish your silence. Gemini 1.5 Flash generates
+every single chapter in real time, shaped around your
+actual words — not pre-written branches, not keyword
+matching, not dialogue trees.
+
+The horror genre knows when you are scared.
+The mystery genre knows when you are clever.
+Say nothing when asked — the story treats it as fear.
+Say something brave — the next chapter gets darker.
+Say something clever — the story rewards you for it.
+
+Every playthrough is completely unique because
+every response you give is completely unique.
+No two stories are ever the same.
 
 ---
 
 ## How It Works
 ```
-Choose genre → Name your hero
+Pick Horror or Mystery
         ↓
-Gemini generates Chapter 1
+Enter your hero name and story length
+Short (5 chapters) / Medium (10) / Epic (20)
         ↓
-TTS narrates the story aloud
+Gemini AI forges your opening chapter
         ↓
-NPC character asks you something
+Android TTS narrates the story aloud
+Narrator, NPC and villain each have
+a distinct voice, pitch and speed
         ↓
-You speak your response
+Story pauses — an NPC character speaks directly to you
+"I've seen that look before. Tell me what you're afraid of."
         ↓
-Gemini reads what you said
-and writes the next chapter around it
+Microphone activates — you have 5 seconds
+Speak naturally — anything you say is valid
+        ↓
+Your response is sent to Gemini with full story context:
+genre, hero name, last 3 chapters, what you just said
+        ↓
+Gemini writes the next chapter specifically
+around what you told it
+        ↓
+New scene illustration loads with crossfade
+Mood-matched ambient audio shifts
+Story continues — darker, deeper, more personal
         ↓
 Repeat until The End
 ```
 
-Your silence = fear.
-Your bravery = harder story.
-Every playthrough is completely different.
+**Your silence = the story treats it as fear**
+**Your bravery = the next chapter gets harder**
+**Your cleverness = the story rewards it**
+**Your exact words shape every chapter**
 
----
+No two playthroughs are ever the same because
+no two conversations are ever the same.
 
 ## Screenshots
 
@@ -58,6 +90,8 @@ Every playthrough is completely different.
 ![Story Forging](readme_assets/forging.png)
 
 ![Game Screen](readme_assets/game.png)
+
+![Game Screen 2](readme_assets/game2.png)
 
 ![Story End](readme_assets/story_end.png)
 
@@ -110,10 +144,11 @@ Requires Android 8.0+ — Android TV only
 
 ---
 
-<div align="center">
 
-Built by Samarth · Powered by Google Gemini AI
+<h4 align="center">
+
+<b>Built with ❤️ by Samarth</b>
 
 ⭐ Star this repo if you found it useful
 
-</div>
+</h4>
